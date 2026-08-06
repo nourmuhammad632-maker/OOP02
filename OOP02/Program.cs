@@ -119,16 +119,175 @@ namespace OOP02
 
             //Console.WriteLine("Copied Address:");
             //Console.WriteLine(address2);
-        
 
 
-    
+
+
 
 
 
             #endregion
+            #region Question4
+            //Console.Write("Enter Delivery Center Name: ");
+            //string centerName = Console.ReadLine()!;
+
+            //DeliveryCenter center = new DeliveryCenter(centerName);
 
 
+            //// ================= Standard Shipment =================
+
+            //Console.WriteLine("\nEnter Standard Shipment Data");
+
+            //Console.Write("Tracking Code: ");
+            //string sTracking = Console.ReadLine()!;
+
+            //Console.Write("Description: ");
+            //string sDescription = Console.ReadLine()!;
+
+            //Console.Write("Weight: ");
+            //decimal sWeight = decimal.Parse(Console.ReadLine()!);
+
+            //Console.Write("Delivery Fee: ");
+            //decimal sFee = decimal.Parse(Console.ReadLine()!);
+
+            //Console.Write("City: ");
+            //string sCity = Console.ReadLine()!;
+
+            //Console.Write("Street: ");
+            //string sStreet = Console.ReadLine()!;
+
+            //Console.Write("Building Number: ");
+            //int sBuilding = int.Parse(Console.ReadLine()!);
+
+            //DeliveryAddress sAddress = new DeliveryAddress(sCity, sStreet, sBuilding);
+
+            //StandardShipment standard = new StandardShipment(sTracking, sDescription,sWeight,sFee,sAddress);
+
+            //center.AddShipment(standard);
+            //Console.WriteLine("Shipment Added Successfully.");
+
+
+            //// ================= Express Shipment =================
+
+            //Console.WriteLine("\nEnter Express Shipment Data");
+
+            //Console.Write("Tracking Code: ");
+            //string eTracking = Console.ReadLine()!;
+
+            //Console.Write("Description: ");
+            //string eDescription = Console.ReadLine()!;
+
+            //Console.Write("Weight: ");
+            //decimal eWeight = decimal.Parse(Console.ReadLine()!);
+
+            //Console.Write("Delivery Fee: ");
+            //decimal eFee = decimal.Parse(Console.ReadLine()!);
+
+            //Console.Write("Extra Fee: ");
+            //decimal extraFee = decimal.Parse(Console.ReadLine()!);
+
+            //Console.Write("City: ");
+            //string eCity = Console.ReadLine()!;
+
+            //Console.Write("Street: ");
+            //string eStreet = Console.ReadLine()!;
+
+            //Console.Write("Building Number: ");
+            //int eBuilding = int.Parse(Console.ReadLine()!);
+
+            //DeliveryAddress eAddress = new DeliveryAddress(eCity, eStreet, eBuilding);
+
+            //ExpressShipment express = new ExpressShipment(eTracking, eDescription, eWeight, eFee, eAddress, extraFee);
+            //center.AddShipment(express);
+            //Console.WriteLine("Shipment Added Successfully.");
+
+
+            //// ================= International Shipment =================
+
+            //Console.WriteLine("\nEnter International Shipment Data");
+
+            //Console.Write("Tracking Code: ");
+            //string iTracking = Console.ReadLine()!;
+
+            //Console.Write("Description: ");
+            //string iDescription = Console.ReadLine()!;
+
+            //Console.Write("Weight: ");
+            //decimal iWeight = decimal.Parse(Console.ReadLine()!);
+
+            //Console.Write("Delivery Fee: ");
+            //decimal iFee = decimal.Parse(Console.ReadLine()!);
+
+            //Console.Write("Destination Country: ");
+            //string country = Console.ReadLine()!;
+
+            //Console.Write("Customs Fee: ");
+            //decimal customsFee = decimal.Parse(Console.ReadLine()!);
+
+            //Console.Write("City: ");
+            //string iCity = Console.ReadLine()!;
+
+            //Console.Write("Street: ");
+            //string iStreet = Console.ReadLine()!;
+
+            //Console.Write("Building Number: ");
+            //int iBuilding = int.Parse(Console.ReadLine()!);
+
+            //DeliveryAddress iAddress = new DeliveryAddress(iCity, iStreet, iBuilding);
+
+            //InternationalShipment international = new InternationalShipment(iTracking, iDescription,iWeight,iFee,iAddress,country, customsFee);
+
+            //center.AddShipment(international);
+            //Console.WriteLine("Shipment Added Successfully.");
+
+
+            //// ================= Print All =================
+
+            //Console.WriteLine("\nAll Shipments:");
+            //center.PrintAllShipments();
+
+
+            //// ================= Search =================
+
+            //Console.Write("\nEnter Tracking Code To Search: ");
+            //string searchCode = Console.ReadLine()!;
+
+            //Shipment? shipment = center[searchCode];
+
+            //if (shipment != null)
+            //{
+            //    Console.WriteLine("Shipment Found:");
+            //    shipment.PrintShipment();
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Shipment Not Found.");
+            //}
+
+
+            //// ================= Remove =================
+
+            //Console.Write("\nEnter Tracking Code To Remove: ");
+            //string removeCode = Console.ReadLine()!;
+
+            //if (center.RemoveShipment(removeCode))
+            //{
+            //    Console.WriteLine("Shipment Removed Successfully.");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Shipment Not Found.");
+            //}
+
+
+            //// ================= Print Remaining =================
+
+            //Console.WriteLine("\nRemaining Shipments:");
+            //center.PrintAllShipments();
+
+            #endregion
+
+
+        }
     }
-}
 }

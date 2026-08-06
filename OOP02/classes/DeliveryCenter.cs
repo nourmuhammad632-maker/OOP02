@@ -4,26 +4,35 @@ using System.Text;
 
 namespace OOP02.classes
 {
-    internal struct DeliveryCenter
+    internal class  DeliveryCenter
 
     {
         #region Attributes
-        private Shipment[] shipments;
+        
+        private Shipment?[] shipments;
+
 
 
 
         #endregion
         #region Constructor
-        public DeliveryCenter(int size) {  
-            shipments = new Shipment[size];
-            
+        public DeliveryCenter(string centerName) {  
+            shipments = new Shipment?[20];
+            CenterName=centerName;
+
+
         }
 
 
 
         #endregion
+        #region property
+        public string CenterName { get; set; }
 
+
+        #endregion
         #region indexer
+
         public Shipment? this[int index]
         {
             get
@@ -42,7 +51,7 @@ namespace OOP02.classes
                 if (index >= 0 && index < shipments.Length)
                 {
 
-                    shipments[index] = value!;
+                    shipments[index] = value;
                 }
 
 
@@ -56,7 +65,7 @@ namespace OOP02.classes
                 for (int i = 0; i < shipments.Length; i++)
                 {
 
-                    if (shipments[i].TrackingCode == trackingcode)
+                    if (shipments[i] != null && shipments[i].TrackingCode == trackingcode)
                     {
                         return shipments[i];
                     }
@@ -81,7 +90,33 @@ namespace OOP02.classes
             }
                 return false;
         
-        }   
+        }
+        public bool RemoveShipment(string trackingcode)
+        {
+            for (int i = 0; i < shipments.Length; i++)
+            {
+                if (shipments[i] != null && shipments[i].TrackingCode == trackingcode)
+                {
+                    shipments[i] = null;
+                    return true;
+                }
+            }
+                return false;
+            }
+
+        public void PrintAllShipments()
+        {
+            for (int i = 0; i < shipments.Length; i++)
+            {
+                if (shipments[i] != null)
+                {
+                    shipments[i]!.PrintShipment();
+                    Console.WriteLine("-------------------");
+                }
+            }
+        }
+
+
         #endregion
 
 

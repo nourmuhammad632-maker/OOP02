@@ -10,7 +10,7 @@ namespace OOP02.classes
 
         private string? trackingcode;
         private string? description;
-        private double weight;
+        private decimal weight;
         private decimal deliveryfree;
         private DeliveryAddress destination;
 
@@ -44,7 +44,7 @@ namespace OOP02.classes
 
         }
         //read/write property with validation.
-        public double Weight
+        public decimal Weight
         {
             get { return weight; }
             set
@@ -78,11 +78,11 @@ namespace OOP02.classes
 
 
 
-        public decimal EstimatedCost
+        public virtual  decimal EstimatedCost
         {
             get
             {
-                return deliveryfree + ((decimal)weight * 5);
+                return deliveryfree + weight * 5;
             }
         }
 
@@ -90,6 +90,10 @@ namespace OOP02.classes
 
         #endregion
         #region Constructors
+
+
+       
+
         //The first constructor receives only trackingCode.
         public Shipment(string trackingCode)
         {
@@ -102,7 +106,7 @@ namespace OOP02.classes
 
         //The second constructor receives trackingCode, description, weight, deliveryFee, and destination.
         //Each constructor must initialize the object with valid data.
-        public Shipment(string trackingCode, string description, double weight, decimal deliveryfree, DeliveryAddress destination)
+        public Shipment(string trackingCode, string description, decimal weight, decimal deliveryfree, DeliveryAddress destination)
         {
             TrackingCode = trackingCode;
             Description = description;

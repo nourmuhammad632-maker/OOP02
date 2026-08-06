@@ -4,7 +4,7 @@ using System.Text;
 
 namespace OOP02.classes
 {
-    internal class DeliveryAddress
+    internal struct DeliveryAddress
     {
         #region Attributes
         public string? city;
