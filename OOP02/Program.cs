@@ -25,7 +25,25 @@ namespace OOP02
             //    //it allow inhertance and oop concepts (it will reusing code)
 
             #endregion
+            #region Question2
+            ////a) Which class is the parent class?
+            ////shipment
 
+            ////===================================
+
+            ////b) Which class is the child class?
+            ////ExpressShipment
+
+            ////=============================
+
+            ////c) What members are inherited by ExpressShipment?
+            ////inherits all accessible members from Shipment
+
+
+            ////==============================
+            ////d) Why is inheritance better than duplicating the same code in multiple classes?
+            ////It reduces code duplication, improves code reuse, and makes maintenance easier
+            #endregion
         }
     }
 }
